@@ -1,11 +1,11 @@
 # Java
-backend/target/
+meal-planner/backend/target/
 *.class
 
 # Node
-frontend/node_modules/
-frontend/dist/
-frontend/test-*.html
+meal-planner/frontend/node_modules/
+meal-planner/frontend/dist/
+meal-planner/frontend/test*.html
 
 # IDE
 .idea/
@@ -30,3 +30,17 @@ gen.py
 write_app.py
 app_b64.txt
 pipe_test.txt
+
+# Codex local tooling
+.codex-skills/
+
+# Local Maven
+tools/
+
+# Legacy startup scripts (hardcoded paths)
+run-frontend.cmd
+start-frontend.bat
+start-server.vbs
+
+# Debug vite config
+meal-planner/frontend/vite.config.mjs
