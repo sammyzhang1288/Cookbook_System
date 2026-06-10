@@ -1,0 +1,32 @@
+# Java
+backend/target/
+*.class
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/test-*.html
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Maven local repo
+.m2/
+
+# Logs
+*.log
+*.err
+*.txt
+
+# Temp
+gen.py
+write_app.py
+app_b64.txt
+pipe_test.txt
